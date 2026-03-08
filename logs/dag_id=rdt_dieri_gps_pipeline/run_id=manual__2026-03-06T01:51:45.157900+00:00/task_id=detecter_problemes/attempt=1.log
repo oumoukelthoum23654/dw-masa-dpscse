@@ -1,0 +1,14 @@
+{"timestamp":"2026-03-06T01:52:10.353338","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-03-06T01:52:10.362398","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_rdt_dieri.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-03-06T01:52:10.598477Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.598841Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.599094Z","level":"info","event":"Current task name:detecter_problemes","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.599311Z","level":"info","event":"Dag name:rdt_dieri_gps_pipeline","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.770343Z","level":"info","event":"📊 Détection RDT Dieri (416 lignes) :","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.770665Z","level":"info","event":"   P2 inversés    : 44","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.770823Z","level":"info","event":"   P3b hors plage : 1","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.771185Z","level":"info","event":"   P4 manquants   : 1","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.780020","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2026-03-06T01:52:10.869671Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.869898Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:52:10.870028Z","level":"info","event":"Task operator:<Task(PythonOperator): detecter_problemes>","chan":"stdout","logger":"task"}

@@ -1,0 +1,143 @@
+{"timestamp":"2026-02-21T15:29:40.136346","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:42.939816","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:44.855607","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:47.315517","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:48.835356","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:49.902332","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:50.701437","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:29:52.066025","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:30:39.306575","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:31:23.954040","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:32:29.672649","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:33:24.661254","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:34:15.448597","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:35:05.539986","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:36:03.709176","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:36:40.081089","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:37:28.732528","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:38:02.811750","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:38:53.990921","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:39:58.665125","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:43:40.186693","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:44:55.754896","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:45:33.963083","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:46:10.069018","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:46:50.271719","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:47:31.763431","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:48:21.454280","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:49:03.122120","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:50:04.068371","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:50:46.783107","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:51:37.374542","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:52:44.041381","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:53:34.086697","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:54:30.209658","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:55:25.624088","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:56:15.430445","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:57:15.808251","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T15:59:21.383826","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:00:14.715001","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:01:09.095059","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:02:06.072001","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:02:57.083686","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:03:38.881668","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:04:25.776890","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:05:19.718184","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:06:11.075916","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:07:04.537700","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:07:41.156034","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:08:19.336539","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:08:53.564348","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:09:40.922808","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:10:21.877506","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:11:01.127044","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:11:34.690686","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:12:25.881820","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:13:23.162665","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:14:10.155277","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:14:56.267496","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:15:34.601935","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:16:32.818513","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:17:24.370917","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:18:01.372027","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:18:47.030058","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:19:19.754203","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:20:03.711572","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:20:44.373794","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:21:54.076283","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:27:06.989288","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:30:02.917998","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:31:18.737493","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:35:43.821922","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:37:55.089152","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:44:12.950119","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:45:44.562068","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:46:17.016704","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:47:05.407886","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:47:40.447833","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:48:14.749960","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:48:48.139163","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:49:39.377973","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:50:38.595758","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:51:36.747855","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:52:28.166321","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:53:10.734207","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:55:59.659407","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:56:52.689900","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:57:30.405033","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:58:03.317929","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:58:43.057480","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:59:13.668118","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T16:59:44.788246","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:00:15.222251","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:00:45.643396","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:01:16.228622","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:01:46.996246","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:02:18.185342","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:02:49.691778","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:03:20.573127","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:03:51.123419","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:04:22.212493","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:04:52.513420","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:05:22.829399","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:05:53.436865","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:06:25.762938","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:06:56.830457","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:07:29.032995","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:08:11.837851","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:08:42.466135","level":"error","event":"Process timed out, PID: 1467","logger":"airflow.utils.timeout.TimeoutPosix"}
+{"timestamp":"2026-02-21T17:08:42.498310","level":"error","event":"Failed to import: /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag","error_detail":[{"exc_type":"AirflowTaskTimeout","exc_value":"DagBag import timeout for /opt/airflow/dags/mini_api_to_postgres.py after 30.0s.\nPlease take a look at these docs to improve your DAG import time:\n* https://airflow.apache.org/docs/apache-airflow/3.0.0/best-practices.html#top-level-python-code\n* https://airflow.apache.org/docs/apache-airflow/3.0.0/best-practices.html#reducing-dag-complexity, PID: 1467","exc_notes":[],"syntax_error":null,"is_cause":false,"frames":[{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/models/dagbag.py","lineno":384,"name":"parse"},{"filename":"<frozen importlib._bootstrap_external>","lineno":999,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap>","lineno":488,"name":"_call_with_frames_removed"},{"filename":"/opt/airflow/dags/mini_api_to_postgres.py","lineno":3,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/postgres/hooks/postgres.py","lineno":32,"name":"<module>"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py","lineno":39,"name":"<module>"},{"filename":"<frozen importlib._bootstrap>","lineno":1360,"name":"_find_and_load"},{"filename":"<frozen importlib._bootstrap>","lineno":1331,"name":"_find_and_load_unlocked"},{"filename":"<frozen importlib._bootstrap>","lineno":935,"name":"_load_unlocked"},{"filename":"<frozen importlib._bootstrap_external>","lineno":995,"name":"exec_module"},{"filename":"<frozen importlib._bootstrap_external>","lineno":1100,"name":"get_code"},{"filename":"<frozen importlib._bootstrap_external>","lineno":670,"name":"_classify_pyc"},{"filename":"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/timeout.py","lineno":69,"name":"handle_timeout"}]}]}
+{"timestamp":"2026-02-21T17:11:35.799626","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:12:09.394960","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:12:40.446585","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:13:17.500387","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:13:48.726210","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:14:28.337923","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:15:09.142144","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:15:41.637119","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:16:23.014784","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:17:26.073970","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:18:06.250224","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:18:41.337014","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:19:21.833384","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:20:03.803712","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:20:42.424484","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:21:15.982378","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:21:51.091531","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:22:42.832275","level":"error","event":"Process timed out, PID: 2471","logger":"airflow.utils.timeout.TimeoutPosix"}
+{"timestamp":"2026-02-21T17:22:42.866798Z","level":"error","event":"Exception ignored in: <function _collection_gced at 0x776324a6c4a0>","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.870492Z","level":"error","event":"Traceback (most recent call last):","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.870831Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/sqlalchemy/event/registry.py\", line 53, in _collection_gced","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.871060Z","level":"error","event":"    def _collection_gced(ref):","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.871316Z","level":"error","event":"","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.871520Z","level":"error","event":"  File \"/home/airflow/.local/lib/python3.12/site-packages/airflow/utils/timeout.py\", line 69, in handle_timeout","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.871696Z","level":"error","event":"    raise AirflowTaskTimeout(self.error_message)","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.871856Z","level":"error","event":"airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/mini_api_to_postgres.py after 30.0s.","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.872029Z","level":"error","event":"Please take a look at these docs to improve your DAG import time:","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.872275Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.0.0/best-practices.html#top-level-python-code","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:22:42.872466Z","level":"error","event":"* https://airflow.apache.org/docs/apache-airflow/3.0.0/best-practices.html#reducing-dag-complexity, PID: 2471","chan":"stderr","logger":"processor"}
+{"timestamp":"2026-02-21T17:23:14.332752","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:23:52.103709","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:24:27.193099","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:25:17.085085","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-21T17:26:45.845373","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/mini_api_to_postgres.py","logger":"airflow.models.dagbag.DagBag"}

@@ -1,0 +1,11 @@
+{"timestamp":"2026-03-06T01:38:40.072168","level":"info","event":"DAG bundles loaded: dags-folder, example_dags","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-03-06T01:38:40.083191","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_rendement_sn.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-03-06T01:38:40.320130Z","level":"info","event":"Task instance is in running state","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.320550Z","level":"info","event":" Previous state of the Task instance: queued","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.320870Z","level":"info","event":"Current task name:lire_fichier","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.321145Z","level":"info","event":"Dag name:rendement_sn_gps_pipeline","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.775196Z","level":"info","event":"✅ Rendement SN lu : 87 lignes","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.761706","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator"}
+{"timestamp":"2026-03-06T01:38:40.917667Z","level":"info","event":"Task instance in success state","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.918075Z","level":"info","event":" Previous state of the Task instance: running","chan":"stdout","logger":"task"}
+{"timestamp":"2026-03-06T01:38:40.918318Z","level":"info","event":"Task operator:<Task(PythonOperator): lire_fichier>","chan":"stdout","logger":"task"}
