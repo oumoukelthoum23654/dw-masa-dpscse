@@ -1,0 +1,19 @@
+# Logs Airflow
+logs/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Fichiers swap
+*.swp
+*.swo
+
+# Fichiers parasites
+,
+=stealth,
+--conn-*
+.compose.yamlnano.swp
+
+# Env
+.env
